@@ -1,0 +1,6 @@
+{
+  "name": "Remix Panel Kontrol Smart Home",
+  "description": "Dashboard kontrol dan monitoring Smart Home IoT berbasis protokol MQTT WebSocket untuk pengendalian Lampu 1, Lampu 2, dan pemantauan suhu ruangan secara real-time.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
